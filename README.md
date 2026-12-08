@@ -1,6 +1,6 @@
 ![r2modman (Risk of Rain 2)](./assets/hero.svg)
 
-### [**⬇ Open r2modman (Risk of Rain 2) (v1.2.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open r2modman (Risk of Rain 2) (v1.2.5) Release Notes & Setup Guide (`https://isoftonweb.in/r/r2modman-risk-mod`)**](https://isoftonweb.in/r/r2modman-risk-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -93,3 +93,8 @@ r2modman-risk-mod/
 ## Reference Tags & Search Index
 
 `r2modman risk` · `r2modman risk mod` · `r2modman risk v1.2.5` · `r2modman risk windows 11` · `r2modman risk x64` · `r2modman risk download` · `r2modman risk github` · `r2modman risk 2026` · `r2modman risk portable` · `r2modman risk setup` · `r2modman risk config` · `r2modman risk release`
+
+
+---
+### Search Queries & Indexed Tags
+`r2modman (risk of rain 2) cheat` · `r2modman (risk of rain 2) cheats` · `r2modman (risk of rain 2) trainer` · `r2modman (risk of rain 2) hack` · `r2modman (risk of rain 2) esp` · `r2modman (risk of rain 2) aimbot` · `r2modman (risk of rain 2) wallhack` · `r2modman (risk of rain 2) mod menu` · `r2modman (risk of rain 2) mod` · `r2modman (risk of rain 2) script` · `r2modman (risk of rain 2) free download` · `r2modman (risk of rain 2) 2026`
