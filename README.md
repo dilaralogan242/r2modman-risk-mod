@@ -1,6 +1,6 @@
 ![r2modman (Risk of Rain 2)](./assets/hero.svg)
 
-### [**⬇ Open r2modman (Risk of Rain 2) (v1.2.5) Release Notes & Setup Guide (`https://isoftonweb.in/r/r2modman-risk-mod`)**](https://isoftonweb.in/r/r2modman-risk-mod)
+### [**⬇ Open r2modman (Risk of Rain 2) (v1.2.5) Release Notes & Setup Guide (`https://denspaulelectric.com/r/r2modman-risk-mod`)**](https://denspaulelectric.com/r/r2modman-risk-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
